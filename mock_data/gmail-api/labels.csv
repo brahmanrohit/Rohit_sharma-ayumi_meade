@@ -1,0 +1,7 @@
+id,name,type,messages_total,messages_unread,threads_total,threads_unread
+INBOX,INBOX,system,22,4,22,4
+SENT,SENT,system,0,0,0,0
+STARRED,STARRED,system,1,1,1,1
+Label_district,district,user,8,2,8,2
+Label_union,union,user,1,1,1,1
+Label_alliance,alliance,user,1,0,1,0

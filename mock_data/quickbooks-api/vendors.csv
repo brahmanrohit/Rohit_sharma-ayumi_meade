@@ -1,0 +1,9 @@
+Id,DisplayName,CompanyName,PrimaryEmailAddr,PrimaryPhone,BillAddr_Line1,BillAddr_City,BillAddr_CountrySubDivisionCode,BillAddr_PostalCode,Balance,Active,AcctNum,Vendor1099
+1,Cascade Lumber Supply,Cascade Lumber Supply LLC,ar@cascadelumber.example,(503) 555-3120,88 Mill St,Portland,OR,97203,1240.0,true,CLS-014,true
+2,Pacific Concrete Co,Pacific Concrete Co,billing@pacificconcrete.example,(503) 555-7782,410 Industrial Way,Portland,OR,97210,0.0,true,PCC-021,true
+3,Rivergate Electrical,Rivergate Electrical Inc,office@rivergateelec.example,(503) 555-4419,72 Rivergate Blvd,Portland,OR,97203,560.0,true,RGE-007,false
+4,Hillsboro Hardware,Hillsboro Hardware,sales@hillsborohw.example,(503) 555-2230,19 Cornelius Pass Rd,Hillsboro,OR,97124,312.4,true,HHW-033,false
+5,Tualatin Roofing,Tualatin Roofing LLC,jobs@tualatinroof.example,(503) 555-9914,255 Boones Ferry,Tualatin,OR,97062,0.0,true,TLR-019,true
+6,Beaverton Plumbing,Beaverton Plumbing Co,dispatch@beavertonplumb.example,(503) 555-6650,33 Allen Blvd,Beaverton,OR,97005,845.0,true,BVP-028,true
+7,Sherwood Glass,Sherwood Glass Works,quote@sherwoodglass.example,(503) 555-1207,60 Pine St,Sherwood,OR,97140,0.0,false,SWG-040,false
+8,Columbia Paint Supply,Columbia Paint Supply,orders@columbiapaint.example,(503) 555-8810,144 Marine Dr,Portland,OR,97217,198.75,true,CPS-012,false

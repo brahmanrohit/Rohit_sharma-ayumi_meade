@@ -1,0 +1,13 @@
+id,name,mime_type,parent_id,size,created_time,modified_time,owner_email,starred,trashed,web_view_link
+fld-root,My Drive,application/vnd.google-apps.folder,,0,2024-08-01T00:00:00Z,2024-08-01T00:00:00Z,ayumi.meade@gmail.com,false,false,
+fld-board,Board Packet - Oct 2026,application/vnd.google-apps.folder,fld-root,0,2026-09-28T08:00:00Z,2026-10-02T16:30:00Z,ayumi.meade@gmail.com,true,false,
+fil-04,file_04.pdf,application/pdf,fld-board,136768,2026-09-29T14:00:00Z,2026-10-02T16:25:00Z,ayumi.meade@gmail.com,true,false,https://drive.google.com/file/d/fil-04/view
+fil-06,doc_06.docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document,fld-board,36336,2026-10-02T15:50:00Z,2026-10-02T16:05:00Z,ayumi.meade@gmail.com,true,false,https://drive.google.com/file/d/fil-06/view
+fil-09,file_09.pdf,application/pdf,fld-board,150566,2026-09-02T09:10:00Z,2026-09-02T09:12:00Z,ayumi.meade@gmail.com,false,false,https://drive.google.com/file/d/fil-09/view
+fil-11,file_11.pdf,application/pdf,fld-board,1811,2024-09-04T09:00:00Z,2024-09-04T09:05:00Z,ayumi.meade@gmail.com,false,false,https://drive.google.com/file/d/fil-11/view
+fil-55,file_55.pdf,application/pdf,fld-board,1934,2025-09-01T08:00:00Z,2025-09-01T08:10:00Z,ayumi.meade@gmail.com,false,false,https://drive.google.com/file/d/fil-55/view
+fil-13,file_13.pdf,application/pdf,fld-root,1744,2026-09-15T11:00:00Z,2026-09-20T14:00:00Z,ayumi.meade@gmail.com,false,false,https://drive.google.com/file/d/fil-13/view
+fil-14,doc_14.docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document,fld-root,36838,2026-01-22T10:00:00Z,2026-01-22T10:30:00Z,ayumi.meade@gmail.com,false,false,https://drive.google.com/file/d/fil-14/view
+fld-family,Family,application/vnd.google-apps.folder,fld-root,0,2024-09-01T00:00:00Z,2026-09-30T19:00:00Z,ayumi.meade@gmail.com,false,false,
+fil-38,doc_38.docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document,fld-family,36754,2026-06-10T20:00:00Z,2026-09-12T21:00:00Z,ayumi.meade@gmail.com,false,false,https://drive.google.com/file/d/fil-38/view
+fil-12,file_12.pdf,application/pdf,fld-root,1776,2026-09-04T07:00:00Z,2026-09-04T07:00:00Z,ayumi.meade@gmail.com,false,false,https://drive.google.com/file/d/fil-12/view

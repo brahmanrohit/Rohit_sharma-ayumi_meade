@@ -1,0 +1,290 @@
+[
+  {
+    "Id": "9001",
+    "DocNumber": "INV-MS-2601",
+    "TxnDate": "2026-09-03",
+    "DueDate": "2026-10-03",
+    "CustomerRef": {
+      "value": "11",
+      "name": "Harborview Remodel"
+    },
+    "Line": [
+      {
+        "Amount": 14500.0,
+        "Description": "Kitchen remodel - phase 1",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "name": "Construction Services"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 14500.0,
+    "Balance": 14500.0,
+    "Status": "Open"
+  },
+  {
+    "Id": "9002",
+    "DocNumber": "INV-MS-2602",
+    "TxnDate": "2026-09-08",
+    "DueDate": "2026-10-08",
+    "CustomerRef": {
+      "value": "12",
+      "name": "Linden Deck Build"
+    },
+    "Line": [
+      {
+        "Amount": 6200.0,
+        "Description": "Deck framing and rails",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "name": "Construction Services"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 6200.0,
+    "Balance": 6200.0,
+    "Status": "Open"
+  },
+  {
+    "Id": "9003",
+    "DocNumber": "INV-MS-2603",
+    "TxnDate": "2026-08-12",
+    "DueDate": "2026-09-12",
+    "CustomerRef": {
+      "value": "13",
+      "name": "Oakmont Bath"
+    },
+    "Line": [
+      {
+        "Amount": 8350.0,
+        "Description": "Bathroom retile and fixtures",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "name": "Construction Services"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 8350.0,
+    "Balance": 0,
+    "Status": "Paid"
+  },
+  {
+    "Id": "9004",
+    "DocNumber": "INV-MS-2604",
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "CustomerRef": {
+      "value": "14",
+      "name": "Cedar Hills Addition"
+    },
+    "Line": [
+      {
+        "Amount": 22000.0,
+        "Description": "Room addition - draw 2",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "name": "Construction Services"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 22000.0,
+    "Balance": 22000.0,
+    "Status": "Open"
+  },
+  {
+    "Id": "9005",
+    "DocNumber": "INV-MS-2605",
+    "TxnDate": "2026-08-20",
+    "DueDate": "2026-09-20",
+    "CustomerRef": {
+      "value": "15",
+      "name": "Sellwood Fence"
+    },
+    "Line": [
+      {
+        "Amount": 3100.0,
+        "Description": "Fence replacement",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "name": "Construction Services"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 3100.0,
+    "Balance": 0,
+    "Status": "Paid"
+  },
+  {
+    "Id": "9006",
+    "DocNumber": "INV-MS-2606",
+    "TxnDate": "2026-09-22",
+    "DueDate": "2026-10-22",
+    "CustomerRef": {
+      "value": "16",
+      "name": "Alameda Garage"
+    },
+    "Line": [
+      {
+        "Amount": 9750.0,
+        "Description": "Garage rebuild - draw 1",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "name": "Construction Services"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 9750.0,
+    "Balance": 9750.0,
+    "Status": "Open"
+  },
+  {
+    "Id": "9007",
+    "DocNumber": "INV-MS-2607",
+    "TxnDate": "2026-08-28",
+    "DueDate": "2026-09-28",
+    "CustomerRef": {
+      "value": "17",
+      "name": "Irvington Porch"
+    },
+    "Line": [
+      {
+        "Amount": 2450.0,
+        "Description": "Porch repair",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "name": "Construction Services"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 2450.0,
+    "Balance": 0,
+    "Status": "Paid"
+  },
+  {
+    "Id": "9008",
+    "DocNumber": "INV-MS-2608",
+    "TxnDate": "2026-09-25",
+    "DueDate": "2026-10-25",
+    "CustomerRef": {
+      "value": "18",
+      "name": "Laurelhurst Kitchen"
+    },
+    "Line": [
+      {
+        "Amount": 5400.0,
+        "Description": "Cabinet install",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "name": "Construction Services"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 5400.0,
+    "Balance": 5400.0,
+    "Status": "Open"
+  },
+  {
+    "Id": "9009",
+    "DocNumber": "INV-MS-2609",
+    "TxnDate": "2026-09-29",
+    "DueDate": "2026-10-29",
+    "CustomerRef": {
+      "value": "19",
+      "name": "Mt Scott Reno"
+    },
+    "Line": [
+      {
+        "Amount": 7200.0,
+        "Description": "Whole-floor refinish",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "name": "Construction Services"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 7200.0,
+    "Balance": 7200.0,
+    "Status": "Open"
+  },
+  {
+    "Id": "9010",
+    "DocNumber": "INV-MS-2610",
+    "TxnDate": "2026-08-05",
+    "DueDate": "2026-09-05",
+    "CustomerRef": {
+      "value": "20",
+      "name": "Beaumont Siding"
+    },
+    "Line": [
+      {
+        "Amount": 11800.0,
+        "Description": "Siding replacement",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "name": "Construction Services"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 11800.0,
+    "Balance": 0,
+    "Status": "Paid"
+  },
+  {
+    "Id": "9011",
+    "DocNumber": "INV-MS-2611",
+    "TxnDate": "2026-09-01",
+    "DueDate": "2026-10-02",
+    "CustomerRef": {
+      "value": "21",
+      "name": "Rose City Window"
+    },
+    "Line": [
+      {
+        "Amount": 4300.0,
+        "Description": "Window package",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "name": "Construction Services"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 4300.0,
+    "Balance": 4300.0,
+    "Status": "Open"
+  },
+  {
+    "Id": "9012",
+    "DocNumber": "INV-MS-2612",
+    "TxnDate": "2026-08-30",
+    "DueDate": "2026-09-30",
+    "CustomerRef": {
+      "value": "22",
+      "name": "Foster Deck Stain"
+    },
+    "Line": [
+      {
+        "Amount": 900.0,
+        "Description": "Deck stain and seal",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "name": "Construction Services"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 900.0,
+    "Balance": 0,
+    "Status": "Paid"
+  }
+]

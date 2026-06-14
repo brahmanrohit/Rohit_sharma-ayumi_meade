@@ -1,0 +1,16 @@
+invoice_id,invoice_number,type,contact_id,contact_name,date,due_date,status,line_amount_types,sub_total,total_tax,total,amount_due,amount_paid,currency_code,reference
+iINV-3101,INV-3101,ACCPAY,cx-001,Rose City Print Co,2026-09-12,2026-09-26,PAID,Exclusive,480.00,48.00,528.00,0.00,528.00,USD,Cookbook print run
+iINV-3102,INV-3102,ACCPAY,cx-002,Mt Tabor Catering,2026-09-20,2026-10-04,AUTHORISED,Exclusive,1260.00,126.00,1386.00,1386.00,0.00,USD,Member drive catering
+iINV-3103,INV-3103,ACCREC,cx-003,Pearl District Sponsors LLC,2026-09-15,2026-09-30,PAID,Exclusive,2500.00,0.00,2500.00,0.00,2500.00,USD,Annual sponsorship
+iINV-3104,INV-3104,ACCPAY,cx-004,Willamette AV Rentals,2026-09-22,2026-10-06,AUTHORISED,Exclusive,615.00,61.50,676.50,676.50,0.00,USD,AV for forum
+iINV-3105,INV-3105,ACCPAY,cx-005,Hawthorne Florals,2026-09-25,2026-10-09,PAID,Exclusive,180.00,18.00,198.00,0.00,198.00,USD,Event florals
+iINV-3106,INV-3106,ACCREC,cx-006,Bridgetown Foundation,2026-09-10,2026-09-24,PAID,Exclusive,3200.00,0.00,3200.00,0.00,3200.00,USD,Program grant
+iINV-3107,INV-3107,ACCPAY,cx-007,Alberta Arts Collective,2026-09-28,2026-10-12,AUTHORISED,Exclusive,420.00,42.00,462.00,462.00,0.00,USD,Workshop supplies
+iINV-3108,INV-3108,ACCPAY,cx-008,Sellwood Bookbinders,2026-09-30,2026-10-14,AUTHORISED,Exclusive,295.00,29.50,324.50,324.50,0.00,USD,Cookbook binding
+iINV-3109,INV-3109,ACCREC,cx-003,Pearl District Sponsors LLC,2026-08-15,2026-08-29,PAID,Exclusive,1500.00,0.00,1500.00,0.00,1500.00,USD,Event tier
+iINV-3110,INV-3110,ACCPAY,cx-002,Mt Tabor Catering,2026-08-20,2026-09-03,PAID,Exclusive,980.00,98.00,1078.00,0.00,1078.00,USD,Volunteer lunch
+iINV-3111,INV-3111,ACCPAY,cx-001,Rose City Print Co,2026-08-05,2026-08-19,PAID,Exclusive,260.00,26.00,286.00,0.00,286.00,USD,Flyers
+iINV-3112,INV-3112,ACCREC,cx-006,Bridgetown Foundation,2026-08-01,2026-08-15,PAID,Exclusive,2750.00,0.00,2750.00,0.00,2750.00,USD,Matching gift
+iINV-3113,INV-3113,ACCPAY,cx-004,Willamette AV Rentals,2026-08-22,2026-09-05,PAID,Exclusive,540.00,54.00,594.00,0.00,594.00,USD,Mic rentals
+iINV-3114,INV-3114,ACCPAY,cx-005,Hawthorne Florals,2026-08-28,2026-09-11,PAID,Exclusive,150.00,15.00,165.00,0.00,165.00,USD,Centerpieces
+iINV-3115,INV-3115,ACCPAY,cx-007,Alberta Arts Collective,2026-09-05,2026-09-19,PAID,Exclusive,375.00,37.50,412.50,0.00,412.50,USD,Banner art

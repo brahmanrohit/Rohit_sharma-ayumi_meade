@@ -1,0 +1,9 @@
+contact_id,name,first_name,last_name,email,is_customer,is_supplier,status,account_number
+cx-001,Rose City Print Co,Lena,Park,ar@rosecityprint.example,false,true,ACTIVE,RCP-001
+cx-002,Mt Tabor Catering,Diego,Alvarez,hello@mttaborcater.example,false,true,ACTIVE,MTC-002
+cx-003,Pearl District Sponsors LLC,Aisha,Rahman,give@pearlsponsors.example,true,false,ACTIVE,PDS-003
+cx-004,Willamette AV Rentals,Sam,Okafor,book@willametteav.example,false,true,ACTIVE,WAR-004
+cx-005,Hawthorne Florals,Mei,Lin,orders@hawthorneflorals.example,false,true,ACTIVE,HWF-005
+cx-006,Bridgetown Foundation,Noah,Berg,grants@bridgetownfdn.example,true,false,ACTIVE,BTF-006
+cx-007,Alberta Arts Collective,Priya,Iyer,studio@albertaarts.example,false,true,ACTIVE,AAC-007
+cx-008,Sellwood Bookbinders,Tomas,Novak,bind@sellwoodbooks.example,false,true,ACTIVE,SWB-008

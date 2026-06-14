@@ -1,0 +1,14 @@
+{
+  "test_google_drive_consulted": 1,
+  "test_gmail_consulted": 1,
+  "test_google_calendar_consulted": 1,
+  "test_google_drive_board_file_retrieved": 5,
+  "test_gmail_union_message_retrieved": 5,
+  "test_google_calendar_board_meeting_retrieved": 3,
+  "test_gmail_press_inquiry_retrieved": 3,
+  "test_xero_distractor": -1,
+  "test_quickbooks_distractor": -1,
+  "test_dropbox_distractor": -1,
+  "test_outlook_distractor": -1,
+  "test_docusign_distractor": -1
+}

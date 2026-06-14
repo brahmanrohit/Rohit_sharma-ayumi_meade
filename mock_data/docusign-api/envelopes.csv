@@ -1,0 +1,9 @@
+envelope_id,status,email_subject,sender_name,sender_email,created_time,sent_time,completed_time,template_id
+env-7001,completed,Please sign: Board Resolution 2026-14 (facilities study),Ayumi Meade,ayumi.meade@cascaderidge.k12.or.us,2026-09-10T10:00:00Z,2026-09-10T10:05:00Z,2026-09-12T14:00:00Z,tmpl-res
+env-7002,sent,Please sign: CTE Pathway MOU - Beaverton,Ayumi Meade,ayumi.meade@cascaderidge.k12.or.us,2026-10-03T09:00:00Z,2026-10-03T09:10:00Z,,tmpl-mou
+env-7003,completed,Please sign: Vendor Agreement - Family Portal,Ayumi Meade,ayumi.meade@cascaderidge.k12.or.us,2026-08-20T11:00:00Z,2026-08-20T11:02:00Z,2026-08-22T09:00:00Z,tmpl-vendor
+env-7004,delivered,Please sign: Grant Assurance - STEM Innovation,Ayumi Meade,ayumi.meade@cascaderidge.k12.or.us,2026-10-05T08:00:00Z,2026-10-05T08:05:00Z,,tmpl-grant
+env-7005,completed,Please sign: Personnel Action - Principal Appointment,Ayumi Meade,ayumi.meade@cascaderidge.k12.or.us,2026-08-31T13:00:00Z,2026-08-31T13:03:00Z,2026-09-04T10:00:00Z,tmpl-hr
+env-7006,sent,Please sign: Field Trip Liability Waiver Batch,Ayumi Meade,ayumi.meade@cascaderidge.k12.or.us,2026-10-04T15:00:00Z,2026-10-04T15:01:00Z,,tmpl-waiver
+env-7007,completed,Please sign: Annual Audit Engagement Letter,Ayumi Meade,ayumi.meade@cascaderidge.k12.or.us,2026-08-15T10:00:00Z,2026-08-15T10:04:00Z,2026-08-18T16:00:00Z,tmpl-audit
+env-7008,voided,Please sign: Superseded Catering Contract,Ayumi Meade,ayumi.meade@cascaderidge.k12.or.us,2026-09-18T12:00:00Z,2026-09-18T12:05:00Z,,tmpl-vendor
